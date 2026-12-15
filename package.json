@@ -5,14 +5,16 @@
   "description": "HouseBuilder TypeScript Project for Minecraft",
   "private": true,
   "devDependencies": {
-    "@minecraft/core-build-tasks": "^4.0.0",
-    "@types/jest": "^29.5.14",
-    "eslint-plugin-minecraft-linting": "^1.2.2",
-    "jest": "^29.7.0",
+    "@minecraft/core-build-tasks": "^5.7.1",
+    "@types/jest": "^30.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.76.0",
+    "@typescript-eslint/parser": "^8.76.0",
+    "eslint-plugin-minecraft-linting": "^2.0.13",
+    "jest": "^30.5.2",
     "source-map": "^0.7.4",
-    "ts-jest": "^29.2.5",
-    "ts-node": "^10.9.1",
-    "typescript": "^5.6.3"
+    "ts-jest": "^29.4.15",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
   },
   "scripts": {
     "test": "jest",
@@ -26,13 +28,20 @@
     "enablemcpreviewloopback": "CheckNetIsolation.exe LoopbackExempt -a -p=S-1-15-2-424268864-5579737-879501358-346833251-474568803-887069379-4040235476"
   },
   "dependencies": {
-    "@langchain/core": "^1.0.5",
-    "@langchain/openai": "^1.1.1",
+    "@langchain/core": "^1.5.5",
+    "@langchain/openai": "^1.8.8",
     "@minecraft/math": "^1.4.0",
     "@minecraft/server": "^1.13.0",
     "@minecraft/server-ui": "^1.2.0",
     "@minecraft/vanilla-data": "^1.21.20",
-    "langchain": "^1.0.4",
-    "zod": "^4.1.12"
+    "langchain": "^1.6.12",
+    "zod": "^4.6.7"
+  },
+  "overrides": {
+    "vitest": "^4.1.12",
+    "glob": "^14.0.9",
+    "test-exclude": {
+      "minimatch": "^11.0.13"
+    }
   }
 }
